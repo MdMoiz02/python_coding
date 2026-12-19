@@ -20,6 +20,11 @@ I'm building my programming skills with Python and looking for an opportunity to
 | [Keep unique list elements](python24.py) | Functions, lists, preserving order |
 | [Flatten a nested tuple](pyhton22.py) | Tuples, recursion |
 | [Sort squared values](python19.py) | Functions, list comprehensions, sorting |
+| [Check for a palindrome](python25.py) | Functions, strings, character checks |
+| [Calculate a factorial](python26.py) | Conditionals, loops, arithmetic |
+| [Check for a prime number](python27.py) | Functions, conditionals, loops |
+| [Count words in a sentence](python28.py) | Strings, `split()`, built-in functions |
+| [Summarize a list of integers](python29.py) | Lists, input processing, built-in functions |
 
 The repository also includes smaller exercises with strings, grades, lists, and loops. Each script can be run on its own; some ask for input in the terminal.
 
