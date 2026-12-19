@@ -1,3 +1,45 @@
-# python_coding
-This is my first github.
-In this,i'm going write codes related to the python language that i am learning in the my intenship.
+# Hi, I'm MdMoiz02 👋
+
+**Aspiring software developer | Seeking a Software Developer Internship**
+
+I'm building my programming skills with Python and looking for an opportunity to contribute, learn from experienced developers, and grow through real-world software projects. This repository is a collection of hands-on exercises as I strengthen my programming fundamentals.
+
+## What I'm practicing
+
+- Python fundamentals, user input, and output
+- Conditional logic and loops
+- Lists, tuples, and basic data processing
+- Functions, list comprehensions, and problem-solving
+
+## Featured exercises
+
+| Exercise | Concepts practiced |
+| --- | --- |
+| [Menu-driven calculator](python3.py) | Arithmetic, conditionals, input validation |
+| [Find pairs that sum to a target](python23.py) | Tuples, nested loops, basic algorithms |
+| [Keep unique list elements](python24.py) | Functions, lists, preserving order |
+| [Flatten a nested tuple](pyhton22.py) | Tuples, recursion |
+| [Sort squared values](python19.py) | Functions, list comprehensions, sorting |
+
+The repository also includes smaller exercises with strings, grades, lists, and loops. Each script can be run on its own; some ask for input in the terminal.
+
+## Run an exercise
+
+You need Python 3. Clone the repository and run a script from its directory:
+
+```bash
+git clone https://github.com/MdMoiz02/python_coding.git
+cd python_coding
+python3 python3.py
+```
+
+Replace `python3.py` with the exercise you want to try.
+
+## Get in touch
+
+I'm open to Software Developer Internship opportunities.
+
+- **Email:** [mdmoiz2929@gmail.com](mailto:mdmoiz2929@gmail.com)
+- **GitHub:** [@MdMoiz02](https://github.com/MdMoiz02)
+
+*I'm preparing my LinkedIn profile and will add it here when it's ready.*
