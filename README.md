@@ -25,6 +25,9 @@ I'm building my programming skills with Python and looking for an opportunity to
 | [Check for a prime number](python27.py) | Functions, conditionals, loops |
 | [Count words in a sentence](python28.py) | Strings, `split()`, built-in functions |
 | [Summarize a list of integers](python29.py) | Lists, input processing, built-in functions |
+| [Print a Fibonacci sequence](python30.py) | Loops, multiple assignment |
+| [Check for an Armstrong number](python31.py) | Strings, loops, arithmetic |
+| [Print a multiplication table](python32.py) | Loops, arithmetic |
 
 The repository also includes smaller exercises with strings, grades, lists, and loops. Each script can be run on its own; some ask for input in the terminal.
 
