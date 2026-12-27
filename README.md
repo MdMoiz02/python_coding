@@ -28,6 +28,9 @@ I'm building my programming skills with Python and looking for an opportunity to
 | [Print a Fibonacci sequence](python30.py) | Loops, multiple assignment |
 | [Check for an Armstrong number](python31.py) | Strings, loops, arithmetic |
 | [Print a multiplication table](python32.py) | Loops, arithmetic |
+| [Calculate GCD and LCM](python33.py) | Functions, modulo, arithmetic |
+| [Reverse an integer](python34.py) | Strings, slicing, sign handling |
+| [Count vowels in a sentence](python35.py) | Strings, iteration, counters |
 
 The repository also includes smaller exercises with strings, grades, lists, and loops. Each script can be run on its own; some ask for input in the terminal.
 
