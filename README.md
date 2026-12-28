@@ -34,6 +34,14 @@ I'm building my programming skills with Python and looking for an opportunity to
 
 The repository also includes smaller exercises with strings, grades, lists, and loops. Each script can be run on its own; some ask for input in the terminal.
 
+## Automation and API projects
+
+The [`projects`](projects/) directory contains practical programs that use Python libraries and organize work across:
+
+- [API health checker](projects/api_health_checker.py) - checks HTTP endpoints with `requests`
+- [File organizer](projects/file_organizer.py) - sorts files into folders using `pathlib` and `shutil`
+- [SQLite task tracker](projects/task_tracker.py) - manages tasks using the standard-library `sqlite3` module
+
 ## Run an exercise
 
 You need Python 3. Clone the repository and run a script from its directory:
