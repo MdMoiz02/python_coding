@@ -34,3 +34,15 @@ python3 projects/task_tracker.py list
 python3 projects/task_tracker.py done 1
 python3 projects/task_tracker.py delete 1
 ```
+
+## Encapsulation examples
+
+These examples keep object state private and expose safe operations:
+
+```bash
+python3 projects/bank_account.py
+python3 projects/student_record.py
+```
+
+`BankAccount` validates deposits and withdrawals, while `StudentRecord` exposes
+grades as an immutable tuple and checks each grade before storing it.

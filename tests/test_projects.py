@@ -6,7 +6,9 @@ from unittest.mock import Mock, patch
 import requests
 
 from projects.api_health_checker import check_url
+from projects.bank_account import BankAccount
 from projects.file_organizer import organize
+from projects.student_record import StudentRecord
 from projects.task_tracker import (
     add_task,
     complete_task,
@@ -73,6 +75,40 @@ class TaskTrackerTests(unittest.TestCase):
 
             self.assertTrue(delete_task(database, task_id))
             self.assertEqual(list_tasks(database), [])
+
+
+class EncapsulationTests(unittest.TestCase):
+    def test_bank_account_controls_balance_changes(self):
+        account = BankAccount("  Alex  ", 100.0)
+        account.deposit(25.0)
+        account.withdraw(40.0)
+
+        self.assertEqual(account.owner, "Alex")
+        self.assertEqual(account.balance, 85.0)
+        with self.assertRaises(AttributeError):
+            account.balance = 0
+
+    def test_bank_account_rejects_invalid_transactions(self):
+        account = BankAccount("Alex", 20.0)
+
+        with self.assertRaises(ValueError):
+            account.deposit(0)
+        with self.assertRaises(ValueError):
+            account.withdraw(21.0)
+        self.assertEqual(account.balance, 20.0)
+
+    def test_student_record_validates_and_protects_grades(self):
+        student = StudentRecord("Jordan")
+        student.add_grade(80)
+        student.add_grade(100)
+
+        self.assertEqual(student.grades, (80, 100))
+        self.assertEqual(student.average, 90)
+        with self.assertRaises(AttributeError):
+            student.grades = ()
+        with self.assertRaises(ValueError):
+            student.add_grade(101)
+        self.assertEqual(student.grades, (80, 100))
 
 
 if __name__ == "__main__":

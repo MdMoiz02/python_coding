@@ -10,6 +10,7 @@ I'm building my programming skills with Python and looking for an opportunity to
 - Conditional logic and loops
 - Lists, tuples, and basic data processing
 - Functions, list comprehensions, and problem-solving
+- Classes, properties, and encapsulation
 
 ## Featured exercises
 
@@ -41,6 +42,8 @@ The [`projects`](projects/) directory contains practical programs that use Pytho
 - [API health checker](projects/api_health_checker.py) - checks HTTP endpoints with `requests`
 - [File organizer](projects/file_organizer.py) - sorts files into folders using `pathlib` and `shutil`
 - [SQLite task tracker](projects/task_tracker.py) - manages tasks using the standard-library `sqlite3` module
+- [Bank account](projects/bank_account.py) - protects account state and validates deposits and withdrawals
+- [Student record](projects/student_record.py) - controls access to student grades with properties and methods
 
 ## Run an exercise
 
