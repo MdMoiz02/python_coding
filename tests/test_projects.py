@@ -7,7 +7,9 @@ import requests
 
 from projects.api_health_checker import check_url
 from projects.bank_account import BankAccount
+from projects.dice_roller import roll_dice
 from projects.file_organizer import organize
+from projects.lottery_picker import pick_numbers
 from projects.student_record import StudentRecord
 from projects.task_tracker import (
     add_task,
@@ -109,6 +111,37 @@ class EncapsulationTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             student.add_grade(101)
         self.assertEqual(student.grades, (80, 100))
+
+
+class RandomProgramTests(unittest.TestCase):
+    def test_roll_dice_returns_requested_values_in_range(self):
+        with patch("projects.dice_roller.random.randint", side_effect=[2, 6, 1]) as randint:
+            rolls = roll_dice(count=3, sides=6)
+
+        self.assertEqual(rolls, [2, 6, 1])
+        self.assertEqual(randint.call_count, 3)
+
+    def test_roll_dice_rejects_invalid_arguments(self):
+        with self.assertRaises(ValueError):
+            roll_dice(count=0)
+        with self.assertRaises(ValueError):
+            roll_dice(sides=1)
+
+    def test_lottery_picker_returns_sorted_unique_numbers(self):
+        with patch(
+            "projects.lottery_picker.random.sample",
+            return_value=[8, 2, 5],
+        ) as sample:
+            numbers = pick_numbers(total_numbers=10, selection_count=3)
+
+        self.assertEqual(numbers, [2, 5, 8])
+        sample.assert_called_once_with(range(1, 11), 3)
+
+    def test_lottery_picker_rejects_invalid_selection(self):
+        with self.assertRaises(ValueError):
+            pick_numbers(total_numbers=0, selection_count=1)
+        with self.assertRaises(ValueError):
+            pick_numbers(total_numbers=5, selection_count=6)
 
 
 if __name__ == "__main__":

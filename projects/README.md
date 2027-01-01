@@ -46,3 +46,13 @@ python3 projects/student_record.py
 
 `BankAccount` validates deposits and withdrawals, while `StudentRecord` exposes
 grades as an immutable tuple and checks each grade before storing it.
+
+## Random number examples
+
+Roll dice or pick a sorted set of unique numbers with Python's standard-library
+`random` module:
+
+```bash
+python3 projects/dice_roller.py --count 3 --sides 8
+python3 projects/lottery_picker.py --pool-size 49 --count 6
+```

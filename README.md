@@ -11,6 +11,7 @@ I'm building my programming skills with Python and looking for an opportunity to
 - Lists, tuples, and basic data processing
 - Functions, list comprehensions, and problem-solving
 - Classes, properties, and encapsulation
+- Random number generation and sampling
 
 ## Featured exercises
 
@@ -44,6 +45,8 @@ The [`projects`](projects/) directory contains practical programs that use Pytho
 - [SQLite task tracker](projects/task_tracker.py) - manages tasks using the standard-library `sqlite3` module
 - [Bank account](projects/bank_account.py) - protects account state and validates deposits and withdrawals
 - [Student record](projects/student_record.py) - controls access to student grades with properties and methods
+- [Dice roller](projects/dice_roller.py) - rolls a configurable number of dice with `random`
+- [Lottery number picker](projects/lottery_picker.py) - selects unique random numbers from a pool
 
 ## Run an exercise
 
